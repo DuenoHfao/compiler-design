@@ -1,0 +1,1 @@
+gcc -std=c11 -O2 -Wall -Wextra -o main grey.c
