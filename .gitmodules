@@ -1,0 +1,3 @@
+[submodule "compiler/pseudo-polymorphic/stb"]
+	path = compiler/pseudo-polymorphic/stb
+	url = https://github.com/nothings/stb.git

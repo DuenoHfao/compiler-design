@@ -63,3 +63,11 @@ Purpose: The *Environment/Arguments Section* stores a copy of system-level varia
 Access: **read write** ~~execute~~
 
 Order: Higher Address to Lower Address
+
+## Compiling assembly
+
+Since assembly directly converts readable machine instructions to machine code, it is architecture specific. In general, different CPU architectures provide different instruction sets, but the basic functionalities mostly remain the same.
+
+### Differences between x86 and x86_64
+
+The span of differences between a 32 bit and 64 bit architecture extend beyond the word size. A word defines the number of bytes required to encode an instruction.
